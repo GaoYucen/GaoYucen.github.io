@@ -64,10 +64,10 @@ redirect_from:
 <!--B一作及通讯7-->
 11. [CCF-B] Haitao Zhou, Zhenfeng Yang, Jinpeng Deng, Xinyu Zhuang, Ming Jiang, **Yucen Gao**\*, A Deployed LLM-Based System for Urban Employee Pension Fund Actuarial Analysis, IEEE International Conference on Data Mining (ICDM), 2026. (通讯作者)
 12. [CCF-B] Pengfei Du, **Yucen Gao**\*, Xiaochun Yang, Bin Wang, PID-Controlled Constrained RL for Hub-based Joint Pricing, Dispatching, and Routing with Service Guarantees, International Joint Conference on Artificial Intelligence (IJCAI), 2026. (通讯作者)
-13. [CCF-B] **Yucen Gao**, Zhuoran Li, Jingyu He, Jun Fang, Hui Gao, Xiaofeng Gao, Guihai Chen, Algorithms for Shortest Path Tour Problem, Theoretical Computer Science (TCS), 2025.
+13. [CCF-B] **Yucen Gao**, Zhuoran Li, Jingyu He, Jun Fang, Hui Gao, Xiaofeng Gao, Guihai Chen, Algorithms for Shortest Path Tour Problem, Theoretical Computer Science (TCS), 2025. [[Code](https://github.com/GaoYucen/SPTP)]
 14. [CCF-B] **Yucen Gao**, Dejun Kong, Haipeng Dai, Xiaofeng Gao, Jiaqi Zheng, Fan Wu, Guihai Chen, A Dual-Embedding Based Reinforcement Learning Scheme for Task Assignment Problem in Spatial Crowdsourcing. World Wide Web Journal (WWWJ), 2025.
 15. [CCF-B] **Yucen Gao**, Xikai Wei, Hui Gao, Qun Li, Xiaofeng Gao, Guihai Chen, Spherical Projection Based Clustering Algorithm for Cooperative Sweep Coverage in Crowdsourcing, IEEE International Conference on Web Services (ICWS), 2024.
-16. [CCF-B] **Yucen Gao**, Mingqian Ma, Jiale Zhang, Songjian Zhang, Jun Fang, Xiaofeng Gao, Guihai Chen, Algorithms for Shortest Path Tour Problem in Large-Scale Road Network, International Computing and Combinatorics Conference (COCOON), 2023.
+16. [CCF-B] **Yucen Gao**, Mingqian Ma, Jiale Zhang, Songjian Zhang, Jun Fang, Xiaofeng Gao, Guihai Chen, Algorithms for Shortest Path Tour Problem in Large-Scale Road Network, International Computing and Combinatorics Conference (COCOON), 2023. [[Code](https://github.com/GaoYucen/SPTP)]
 17. [CCF-B] **Yucen Gao**, Yulong Song, Xikai Wei, Xiaofeng Gao, Guihai Chen, SACA: An End-to-End Method for Dispatching, Routing, and Pricing of Online Bus-Booking, International Conference on Database Systems for Advanced Applications (DASFAA), 2023. [[Code](https://github.com/GaoYucen/SACA)]
 18. [CCF-B] **Yucen Gao**, Yuanning Gao, Yuhao Li, Xiaofeng Gao, Xiang Li, Guihai Chen, An Attention-Based Bi-GRU for Route Planning and Order Dispatch of Bus-Booking Platform, International Conference on Database Systems for Advanced Applications (DASFAA), 2021.
 <!--B合作8-->
