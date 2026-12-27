@@ -81,7 +81,7 @@ redirect_from:
 26. [CCF-B] Hao Zhou, **Yucen Gao**, Xiaofeng Gao, Guihai Chen, Real-Time Route Planning Online Order Dispatch for Bus-Booking Platforms, International Conference on Database Systems for Advanced Applications (DASFAA), 2019.
 <!--C以下一作3-->
 27. [CCF-C] **Yucen Gao**, Dejun Kong, Haipeng Dai, Xiaofeng Gao, Jiaqi Zheng, Fan Wu, Guihai Chen, DE-DQN: A Dual-Embedding Based Deep Q-Network for Task Assignment Problem in Spatial Crowdsourcing, APWeb-WAIM International Joint Conference on Web and Big Data (APWeb-WAIM), 2022. (最佳论文奖)
-28. **Yucen Gao**, Yunlong Cheng, Chan Tin Ping, Xiaofeng Gao, Guihai Chen, RL with Balanced Reward and Masking Mechanism for Multi-NUMA Virtual Machine Scheduling, IEEE International Conference on Ubiquitous Information Management and Communication (IMCOM), 2025.
+28. **Yucen Gao**, Yunlong Cheng, Chan Tin Ping, Xiaofeng Gao, Guihai Chen, RL with Balanced Reward and Masking Mechanism for Multi-NUMA Virtual Machine Scheduling, IEEE International Conference on Ubiquitous Information Management and Communication (IMCOM), 2025. [[Code](https://github.com/GaoYucen/BM-DQN)]
 29. **Yucen Gao**, Liang Gong, Chengliang Liu, Yixiang Huang, Xinyang Li, Rhino: An Open-source Embedded Motherboard Design Enabling Complex Behavior of Intelligent Robots, IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), 2019.
 <!--C以下合作3-->
 30. Jianxiong Guo, Zhehao Zhu, **Yucen Gao**, Xiaofeng Gao, Graph Clustering through Users' Properties and Social Influence, International Conference on Combinatorial Optimization and Applications (COCOA), 2023.
@@ -95,6 +95,7 @@ redirect_from:
 
 - **GKD-Recruiter** (*ICML 2026*) — 面向时空众包工人招募的图知识蒸馏框架。 [Code](https://github.com/GaoYucen/GKD-Recruiter)
 - **Lite-GD** (*TMC 2025*) — 面向道路网络拼车路径规划的轻量级编码器-解码器框架。 [Code](https://github.com/GaoYucen/Lite-GD)
+- **BM-DQN** (*IMCOM 2025*) — 基于均衡奖励与动作掩码的多 NUMA 虚拟机在线调度方法。 [Code](https://github.com/GaoYucen/BM-DQN)
 - **PWC** (*KDD 2024*) — 面向网约车路径规划的在线偏好权重估计方法。 [Code](https://github.com/GaoYucen/PWC)
 - **BIRD** (*ICDE 2023*) — 面向有限库存集装箱舱位定价的在线策略选择方法。 [Code](https://github.com/GaoYucen/BIRD)
 - **SACA** (*DASFAA 2023*) — 面向在线巴士预订的调度、路径规划与定价一体化方法。 [Code](https://github.com/GaoYucen/SACA)

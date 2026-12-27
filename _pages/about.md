@@ -78,7 +78,7 @@ Data Engineering, Network Optimization
 26. [CCF-B] Hao Zhou, **Yucen Gao**, Xiaofeng Gao, Guihai Chen, Real-Time Route Planning Online Order Dispatch for Bus-Booking Platforms, International Conference on Database Systems for Advanced Applications (DASFAA), 2019.
 <!--C以下一作3-->
 27. [CCF-C] **Yucen Gao**, Dejun Kong, Haipeng Dai, Xiaofeng Gao, Jiaqi Zheng, Fan Wu, Guihai Chen, DE-DQN: A Dual-Embedding Based Deep Q-Network for Task Assignment Problem in Spatial Crowdsourcing, APWeb-WAIM International Joint Conference on Web and Big Data (APWeb-WAIM), 2022. (Best Paper Award)
-28. **Yucen Gao**, Yunlong Cheng, Chan Tin Ping, Xiaofeng Gao, Guihai Chen, RL with Balanced Reward and Masking Mechanism for Multi-NUMA Virtual Machine Scheduling, IEEE International Conference on Ubiquitous Information Management and Communication (IMCOM), 2025.
+28. **Yucen Gao**, Yunlong Cheng, Chan Tin Ping, Xiaofeng Gao, Guihai Chen, RL with Balanced Reward and Masking Mechanism for Multi-NUMA Virtual Machine Scheduling, IEEE International Conference on Ubiquitous Information Management and Communication (IMCOM), 2025. [[Code](https://github.com/GaoYucen/BM-DQN)]
 29. **Yucen Gao**, Liang Gong, Chengliang Liu, Yixiang Huang, Xinyang Li, Rhino: An Open-source Embedded Motherboard Design Enabling Complex Behavior of Intelligent Robots, IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), 2019.
 <!--C以下合作3-->
 30. Jianxiong Guo, Zhehao Zhu, **Yucen Gao**, Xiaofeng Gao, Graph Clustering through Users' Properties and Social Influence, International Conference on Combinatorial Optimization and Applications (COCOA), 2023.
@@ -92,6 +92,7 @@ Open-source code for selected published papers:
 
 - **GKD-Recruiter** (*ICML 2026*) — Graph knowledge distillation for worker recruitment in spatial crowdsourcing. [Code](https://github.com/GaoYucen/GKD-Recruiter)
 - **Lite-GD** (*TMC 2025*) — A lightweight encoder-decoder framework for carpool route planning in road networks. [Code](https://github.com/GaoYucen/Lite-GD)
+- **BM-DQN** (*IMCOM 2025*) — Online VM scheduling on multi-NUMA servers using balanced rewards and action masking. [Code](https://github.com/GaoYucen/BM-DQN)
 - **PWC** (*KDD 2024*) — Online preference-weight estimation for car-hailing route planning. [Code](https://github.com/GaoYucen/PWC)
 - **BIRD** (*ICDE 2023*) — Online shipping-container pricing with limited inventory. [Code](https://github.com/GaoYucen/BIRD)
 - **SACA** (*DASFAA 2023*) — End-to-end dispatching, routing, and pricing for online bus-booking. [Code](https://github.com/GaoYucen/SACA)
