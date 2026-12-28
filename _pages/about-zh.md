@@ -88,18 +88,6 @@ redirect_from:
 31. Ganyu Huang, Qiaoyi Pan, Shuangying Zhao, **Yucen Gao**, Xiaofeng Gao, Prediction of COVID-19 Outbreak in China and Optimal Return Date for University Students Based on Propagation Dynamics, Journal of Shanghai Jiao Tong University (Science), 2020.
 32. Sijia Li, Kun Song, Boran Yang, **Yucen Gao**, Xiaofeng Gao, Preliminary Assessment of the COVID-19 Outbreak Using 3-Staged Model e-ISHR, Journal of Shanghai Jiao Tong University (Science), 2020.
 
-<span class='anchor' id='research-software'></span>
-# 💻 开源代码
-
-部分已发表论文的开源代码：
-
-- **GKD-Recruiter** (*ICML 2026*) — 面向时空众包工人招募的图知识蒸馏框架。 [Code](https://github.com/GaoYucen/GKD-Recruiter)
-- **Lite-GD** (*TMC 2025*) — 面向道路网络拼车路径规划的轻量级编码器-解码器框架。 [Code](https://github.com/GaoYucen/Lite-GD)
-- **BM-DQN** (*IMCOM 2025*) — 基于均衡奖励与动作掩码的多 NUMA 虚拟机在线调度方法。 [Code](https://github.com/GaoYucen/BM-DQN)
-- **PWC** (*KDD 2024*) — 面向网约车路径规划的在线偏好权重估计方法。 [Code](https://github.com/GaoYucen/PWC)
-- **BIRD** (*ICDE 2023*) — 面向有限库存集装箱舱位定价的在线策略选择方法。 [Code](https://github.com/GaoYucen/BIRD)
-- **SACA** (*DASFAA 2023*) — 面向在线巴士预订的调度、路径规划与定价一体化方法。 [Code](https://github.com/GaoYucen/SACA)
-
 <span class='anchor' id='projects'></span>
 # 🧰 科研项目
 - 国家自然科学基金青年基金（C类），城市复杂风场环境下多无人机协同路径规划研究，2027.01-2029.12，主持

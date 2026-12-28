@@ -85,18 +85,6 @@ Data Engineering, Network Optimization
 31. Ganyu Huang, Qiaoyi Pan, Shuangying Zhao, **Yucen Gao**, Xiaofeng Gao, Prediction of COVID-19 Outbreak in China and Optimal Return Date for University Students Based on Propagation Dynamics, Journal of Shanghai Jiao Tong University (Science), 2020.
 32. Sijia Li, Kun Song, Boran Yang, **Yucen Gao**, Xiaofeng Gao, Preliminary Assessment of the COVID-19 Outbreak Using 3-Staged Model e-ISHR, Journal of Shanghai Jiao Tong University (Science), 2020.
 
-<span class='anchor' id='research-software'></span>
-# 💻 Open-Source Code
-
-Open-source code for selected published papers:
-
-- **GKD-Recruiter** (*ICML 2026*) — Graph knowledge distillation for worker recruitment in spatial crowdsourcing. [Code](https://github.com/GaoYucen/GKD-Recruiter)
-- **Lite-GD** (*TMC 2025*) — A lightweight encoder-decoder framework for carpool route planning in road networks. [Code](https://github.com/GaoYucen/Lite-GD)
-- **BM-DQN** (*IMCOM 2025*) — Online VM scheduling on multi-NUMA servers using balanced rewards and action masking. [Code](https://github.com/GaoYucen/BM-DQN)
-- **PWC** (*KDD 2024*) — Online preference-weight estimation for car-hailing route planning. [Code](https://github.com/GaoYucen/PWC)
-- **BIRD** (*ICDE 2023*) — Online shipping-container pricing with limited inventory. [Code](https://github.com/GaoYucen/BIRD)
-- **SACA** (*DASFAA 2023*) — End-to-end dispatching, routing, and pricing for online bus-booking. [Code](https://github.com/GaoYucen/SACA)
-
 <span class='anchor' id='projects'></span>
 # 🧰 Projects
 - National Natural Science Foundation of China Young Scientists Fund (Category C), Research on Cooperative Path Planning for Multiple UAVs in Complex Urban Wind Field Environments, 2027.01-2029.12, Principal Investigator
