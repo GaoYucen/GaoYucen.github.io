@@ -32,7 +32,7 @@ I am currently an Associate Professor in the School of Software at Northeastern 
 - [2026.09] One paper on decentralized multi-goal multi-agent pathfinding was accepted by **NeurIPS 2026** (Corresponding Author).
 - [2026.08] One paper on pension actuarial analysis using large language models was accepted by **ICDM 2026** (Corresponding Author).
 - [2026.08] One paper on path planning using large language models was accepted by **WISE 2026** (Supervised the student first author).
-- [Ongoing] Serving as the **Web Chair** for **DASFAA 2027**.
+- [Ongoing] Serving as the **Local Chair** for **DASFAA 2027**.
 - [2026.05] One paper on worker recruitment in spatial crowdsourcing with social networks was accepted by **ICML 2026** (First Author).
 - [2026.05] One paper on order dispatching in smart transportation was accepted by **IJCAI 2026** (Student First Author, Corresponding Author).
 - [2026.04] One paper on cross-domain recommendation was accepted by **SIGIR 2026**.
@@ -100,7 +100,8 @@ Data Engineering, Network Optimization
 <span class='anchor' id='academic-services'></span>
 # 🛎 Academic Services
 - Executive Committee Member, Technical Committee on Distributed Computing and Systems of CCF
-- DASFAA 2027 Web Chair
+- Executive Committee Member, Technical Committee on Database of CCF
+- DASFAA 2027 Local Chair
 - Reviewer for ICDE, NeurIPS, WWW, ICML, etc.
 
 <span class='anchor' id='honors-and-awards'></span>
